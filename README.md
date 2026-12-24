@@ -2,6 +2,20 @@
 
 Uli's idea: people jump from word to word, because they already see the next one. It feels like wind.
 
+## Install
+
+Type this into the Claude Code chat:
+
+```
+/plugin install eyes-alt --marketplace hovercat/eyes-alt
+```
+
+Answer `y`, then press Enter. You also need [uv](https://docs.astral.sh/uv/), a small tool that runs Python scripts. So far it's only tested on Linux.
+
+Then ask Claude: "Check the flow of this text." It works for English, and your text stays on your computer.
+
+## How well it works
+
 **Eyes, compared with 84 real people** (Provo Corpus, half of the texts for fitting, these numbers from the other half):
 
 | | Words skipped | Off per word | Time per word, r |

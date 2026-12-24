@@ -10,9 +10,16 @@ Type this into the Claude Code chat:
 /plugin install eyes-alt --marketplace hovercat/eyes-alt
 ```
 
-Answer `y`, then press Enter. You also need [uv](https://docs.astral.sh/uv/), a small tool that runs Python scripts. So far it's only tested on Linux.
+Answer `y`, then press Enter. For GitHub Copilot CLI, run this in your terminal instead:
 
-Then ask Claude: "Check the flow of this text." It works for English, and your text stays on your computer.
+```
+copilot plugin marketplace add hovercat/eyes-alt
+copilot plugin install eyes-alt@eyes-alt
+```
+
+You also need [uv](https://docs.astral.sh/uv/), a small tool that runs Python scripts. So far it's only tested on Linux.
+
+Then ask Claude or Copilot: "Check the flow of this text." It works for English, and your text stays on your computer.
 
 ## How well it works
 

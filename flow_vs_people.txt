@@ -1,0 +1,5 @@
+128 sentences
+flow and time per word: r = -0.67 (p = 4.8e-18)
+flow and words skipped: r = +0.77 (p = 1.2e-26)
+flow and eyes jump back: r = +0.12 (p = 0.18)
+slowest quarter by flow: 221 ms per word, best quarter: 174 ms

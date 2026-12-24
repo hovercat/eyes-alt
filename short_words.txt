@@ -1,0 +1,15 @@
+1-3 letters very familiar  n= 974  people skip  67% model  70%   stop  212 ms model  203   are, now, the, is, its, The
+1-3 letters familiar       n=  67  people skip  51% model  53%   stop  236 ms model  227   use, saw, law, far, bad, did
+1-3 letters less           n=  12  people skip  52% model  49%   stop  225 ms model  238   nor, Im, dig, sun, bag, arm
+1-3 letters unusual        n=   5  people skip  32% model  44%   stop  258 ms model  254   Nui, PGA, 09, 165, 992
+4-5 letters very familiar  n= 279  people skip  47% model  49%   stop  229 ms model  226   that, have, your, when, what, over
+4-5 letters familiar       n= 289  people skip  39% model  43%   stop  244 ms model  241   might, soon, watch, space, music, phone
+4-5 letters less           n= 144  people skip  35% model  39%   stop  245 ms model  253   Apple, smart, inch, agree, vital, crime
+4-5 letters unusual        n=  48  people skip  32% model  34%   stop  259 ms model  268   youre, cheek, Nana, Toto, andor, Rapa
+6-8 letters very familiar  n=   9  people skip  31% model  34%   stop  244 ms model  251   people, because, People
+6-8 letters familiar       n= 179  people skip  26% model  31%   stop  257 ms model  261   though, company, control, British, through, record
+6-8 letters less           n= 283  people skip  24% model  27%   stop  266 ms model  273   silence, doesnt, speaker, artist, Richard, bright
+6-8 letters unusual        n= 129  people skip  21% model  23%   stop  295 ms model  291   invade, glance, sunspot, patches, sunspots, jotted
+9-30 letters familiar       n=  30  people skip  16% model  18%   stop  283 ms model  289   interesting, described, California, financial, education, everything
+9-30 letters less           n= 105  people skip  16% model  16%   stop  296 ms model  298   maintaining, reduction, nationwide, Christmas, knowledge, temperature
+9-30 letters unusual        n= 132  people skip  14% model  13%   stop  336 ms model  318   rumblings, customary, microphone, astronomer, Carrington, observing

@@ -1,0 +1,10 @@
+before altc       smooth 52  heavy 55  drop -2.9
+before altfork    smooth 51  heavy 43  drop +7.5
+before smartcopy  smooth 41  heavy 46  drop -4.8
+before average drop -0.1
+
+now    altc       smooth 54  heavy 49  drop +4.8
+now    altfork    smooth 48  heavy 35  drop +13.2
+now    smartcopy  smooth 44  heavy 40  drop +4.1
+now    average drop 7.4
+

@@ -1,0 +1,32 @@
+HEAVY WRITING, same content. How much lower is the heavy version?
+          text                 would install         interest*            clear*
+before    altc               53 ->  48  +5.2    2.52 -> 2.14       52 ->  40
+before    altfork            38 ->  35  +3.1    2.52 -> 1.87       56 ->  41
+before    smartcopy          54 ->  54  -0.1    2.54 -> 2.31       61 ->  55
+before    AVERAGE DROP                  2.7             0.42               11
+
+eyes      altc               52 ->  49  +2.9    2.53 -> 2.12       52 ->  40
+eyes      altfork            38 ->  36  +2.0    2.52 -> 1.85       56 ->  39
+eyes      smartcopy          54 ->  54  +0.3    2.54 -> 2.32       62 ->  54
+eyes      AVERAGE DROP                  1.7             0.43               12
+
+flow      altc               53 ->  45  +7.8    2.38 -> 1.45       59 ->  35
+flow      altfork            39 ->  29  +9.8    2.34 -> 1.39       63 ->  32
+flow      smartcopy          54 ->  47  +6.9    2.33 -> 1.54       64 ->  43
+flow      AVERAGE DROP                  8.1             0.89               26
+
+heavyonly altc               53 ->  45  +8.1    2.53 -> 1.44       52 ->  34
+heavyonly altfork            42 ->  34  +8.4    2.56 -> 1.36       58 ->  32
+heavyonly smartcopy          54 ->  45  +9.7    2.40 -> 1.53       60 ->  42
+heavyonly AVERAGE DROP                  8.7             1.06               21
+
+* only the rewritten sentences
+
+OLD DAMAGE TEST: points lost against the original
+           original          hype  jargon-first    no-install       no-what       repeats         scary   mean
+before           54          11.0           1.6           3.1           6.7          -0.2           8.1    5.0
+eyes             54          12.3           0.5           4.5           3.9           0.1          10.1    5.2
+flow             54          12.6           2.6           6.5           1.9           0.5           9.1    5.5
+heavyonly        54          12.4           5.8           3.3           1.8           0.6           9.6    5.6
+
+noise: scores of the same text differ by {'before': 2.9, 'eyes': 3.6, 'flow': 3.8, 'heavyonly': 3.5} points

@@ -1,0 +1,7 @@
+skip: -0.132 {'length': np.float64(-0.235), 'short': np.float64(0.346), 'zipf': np.float64(0.167), 'prev_skipped': np.float64(-0.821), 'prev_skipped_length': np.float64(0.14)}
+time: 272.3 {'length': np.float64(8.5), 'zipf': np.float64(-12.6)}
+
+on unseen texts         skipped  2 in a row  ms/word  r(skip)  r(time)  skip off by
+84 people                   45%         17%      164     0.92
+old eyes                    32%         10%      138     0.85     0.86          13%
+new eyes                    44%         17%      141     0.87     0.87           8%

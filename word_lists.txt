@@ -1,0 +1,40 @@
+GECO: 56409 words, skipped 52%. Provo: 2685 words, skipped 44%. In the 'known' list: 87% of Provo words
+
+uses                                       r on Provo  r, up to 4 letters
+length                                          0.839               0.658
+length + wordfreq                               0.857               0.714
+  + bonus for is, a, and (used now)             0.866               0.705
+length + subtlex                                0.853               0.705
+length + films                                  0.842               0.673
+length + wordfreq + known                       0.857               0.713
+length + wordfreq + films + known               0.861               0.711
+sqrt length + wordfreq                          0.869               0.701
+
+Short words, both studies: how often jumped over
+1-2 letters, frequency 6.5-9: novel  75% (n=11397)  texts  72% (n=  489)  I, to, of, a, it, in, is
+1-2 letters, frequency 6-6.5: novel  67% (n= 1376)  texts  64% (n=   18)  me, up, no, do, No, if, us
+1-2 letters, frequency 5-6: novel  64% (n=  414)  texts    - (n=    4)  Mr, am, Oh, Dr, II, St, 5
+1-2 letters, frequency 4-5: novel  55% (n=  124)  texts    - (n=    1)  Ah, Im, Id, Eh, eh, mm, 80
+1-2 letters, frequency 3-4: novel    - (n=    4)  texts    - (n=    1)  Hm, ay, 09
+1-2 letters, frequency 0-3: novel    - (n=    4)  texts    - (n=    0)  û, 3I
+3-3 letters, frequency 6.5-9: novel  65% (n= 7616)  texts  64% (n=  363)  the, and, was, you, not, his, for
+3-3 letters, frequency 6-6.5: novel  62% (n= 3042)  texts  56% (n=  104)  had, her, she, him, one, out, She
+3-3 letters, frequency 5-6: novel  55% (n= 1658)  texts  51% (n=   63)  did, Yes, say, man, sir, too, old
+3-3 letters, frequency 4-5: novel  54% (n=  458)  texts  51% (n=   11)  Mrs, Ive, tea, sat, arm, ran, Ill
+3-3 letters, frequency 3-4: novel  47% (n=  118)  texts    - (n=    2)  ami, mon, Mon, 430, une, ita, wit
+3-3 letters, frequency 0-3: novel  43% (n=   16)  texts    - (n=    2)  hed, jot, Oho, Hed, NoI, sil, onI
+4-4 letters, frequency 6.5-9: novel  56% (n= 2319)  texts  53% (n=  103)  that, have, with, from, this, your, That
+4-4 letters, frequency 6-6.5: novel  53% (n= 2992)  texts  44% (n=  129)  said, been, will, what, very, were, know
+4-4 letters, frequency 5-6: novel  49% (n= 3598)  texts  41% (n=  146)  John, room, must, Miss, down, door, last
+4-4 letters, frequency 4-5: novel  47% (n=  989)  texts  40% (n=   59)  dont, Mary, hall, dear, cant, lady, drew
+4-4 letters, frequency 3-4: novel  43% (n=  226)  texts  35% (n=   13)  isnt, Mace, 17th, tray, sigh, hers, lawn
+4-4 letters, frequency 0-3: novel  39% (n=  102)  texts    - (n=    2)  Japp, Evie, weve, youd, Nibs, Coot, Itll
+
+capitals in the novel: 13 43% ['II', 'ESSEX', 'COURT', 'IN', 'LADY']
+cpr wordfreq 3.42 films % None known by None
+git wordfreq 3.36 films % 0.95 known by 0.7701421800947872
+api wordfreq 3.68 films % None known by None
+url wordfreq 3.86 films % None known by None
+sun wordfreq 4.97 films % 23.33 known by 0.9903381642512079
+nor wordfreq 4.78 films % 13.26 known by 0.9440389294403893
+

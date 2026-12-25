@@ -1,5 +1,7 @@
 # Eyes that glide
 
+[![tests](https://github.com/hovercat/eyes-alt/actions/workflows/test.yml/badge.svg)](https://github.com/hovercat/eyes-alt/actions/workflows/test.yml)
+
 Uli's idea: people jump from word to word, because they already see the next one. It feels like wind.
 
 ## Install
@@ -91,10 +93,10 @@ Literature:
 
 ## Files
 
-`fit.py` (eyes), `flow_vs_people.py`, `run.sh` and `compare.py` (whole reader), `words.csv` and `sentences.csv` (people against model), `runs-first-flow/` (before names like READMEs were fixed). The raw data (70 MB) is at https://osf.io/sjefs/, file `Provo_Corpus-Eyetracking_Data.csv`.
+`test_eyes.py` checks the eyes against the 84 people. `fit.py` (eyes), `flow_vs_people.py`, `run.sh` and `compare.py` (whole reader), `words.csv` and `sentences.csv` (people against model), `runs-first-flow/` (before names like READMEs were fixed). The raw data (70 MB) is at https://osf.io/sjefs/, file `Provo_Corpus-Eyetracking_Data.csv`.
 
 ## License
 
 [CC BY 4.0](LICENSE): use, change and share it, also commercially, as long as you credit hovercat.
 
-Not covered: the texts and reading data from the Provo Corpus in `words.csv` and `sentences.csv`. They belong to their authors.
+`words.csv` and `sentences.csv` are averages we made from the [Provo Corpus](https://osf.io/sjefs/) by Steven G. Luke and Kiel Christianson, also [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit them for the data.

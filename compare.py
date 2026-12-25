@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Does the reader notice heavy writing and damage better? Before, new eyes only, new eyes with flow."""
-import collections, difflib, json, pathlib, statistics as st
+import collections, json, pathlib, statistics as st
 ROOT = pathlib.Path(__file__).resolve().parent
 runs = collections.defaultdict(list)
 for path in sorted((ROOT / "runs").glob("*.json")):

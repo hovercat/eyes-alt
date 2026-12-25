@@ -1,6 +1,6 @@
 # Eyes that glide
 
-[![tests](https://github.com/hovercat/eyes-alt/actions/workflows/test.yml/badge.svg)](https://github.com/hovercat/eyes-alt/actions/workflows/test.yml)
+[![tests](https://github.com/hovercat/eyes-alt/actions/workflows/test.yml/badge.svg)](https://github.com/hovercat/eyes-alt/actions/workflows/test.yml) [![safety](https://github.com/hovercat/eyes-alt/actions/workflows/safety.yml/badge.svg)](https://github.com/hovercat/eyes-alt/actions/workflows/safety.yml)
 
 Uli's idea: people jump from word to word, because they already see the next one. It feels like wind.
 
@@ -94,6 +94,14 @@ Literature:
 ## Files
 
 `test_eyes.py` checks the eyes against the 84 people. `fit.py` (eyes), `flow_vs_people.py`, `run.sh` and `compare.py` (whole reader), `words.csv` and `sentences.csv` (people against model), `runs-first-flow/` (before names like READMEs were fixed). The raw data (70 MB) is at https://osf.io/sjefs/, file `Provo_Corpus-Eyetracking_Data.csv`.
+
+## Is it safe?
+
+- **It reads** only the file you give it.
+- **It sends** nothing. Only the first start downloads the word list.
+- **It changes** nothing.
+
+On every change, GitHub runs the tests, looks for passwords and keys in all commits, and checks the code for known kinds of security holes. The badges at the top show the result. That finds many mistakes, but it's no guarantee, so feel free to read the code.
 
 ## License
 

@@ -58,7 +58,7 @@ Uli: people fly over "is", "a", "but", "and", but not over "cpr". The data agree
 | unusual (only 5 words) | 32% | 50% | 44% |
 
 Words in capitals (CPR) were ignored as names before; now they count.
-The smooth/heavy table above with three readers was made before this change, the full reader after it (`runs-full-first/`: before).
+The smooth/heavy table above with three readers was made before this change, the full reader after it.
 
 ## Which words may be skipped? Lists and literature
 
@@ -93,7 +93,7 @@ Literature:
 
 ## Files
 
-`test_eyes.py` checks the eyes against the 84 people. `fit.py` (eyes), `flow_vs_people.py`, `run.sh` and `compare.py` (whole reader), `words.csv` and `sentences.csv` (people against model), `runs-first-flow/` (before names like READMEs were fixed). The raw data (70 MB) is at https://osf.io/sjefs/, file `Provo_Corpus-Eyetracking_Data.csv`.
+`test_eyes.py` checks the eyes against the 84 people. `fit.py` (eyes), `flow_vs_people.py`, `run.sh` and `compare.py` (whole reader; the texts and results they need are not in this repo), `words.csv` and `sentences.csv` (people against model). The raw data (70 MB) is at https://osf.io/sjefs/, file `Provo_Corpus-Eyetracking_Data.csv`.
 
 ## Is it safe?
 

@@ -1,6 +1,6 @@
 # Eyes that glide
 
-[![tests](https://github.com/hovercat/eyes-alt/actions/workflows/test.yml/badge.svg)](https://github.com/hovercat/eyes-alt/actions/workflows/test.yml) [![safety](https://github.com/hovercat/eyes-alt/actions/workflows/safety.yml/badge.svg)](https://github.com/hovercat/eyes-alt/actions/workflows/safety.yml)
+[![tests](https://github.com/hovercat/eyes-alt/actions/workflows/test.yml/badge.svg)](https://github.com/hovercat/eyes-alt/actions/workflows/test.yml) [![safety](https://github.com/hovercat/eyes-alt/actions/workflows/safety.yml/badge.svg)](https://github.com/hovercat/eyes-alt/actions/workflows/safety.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/hovercat/eyes-alt/badge)](https://scorecard.dev/viewer/?uri=github.com/hovercat/eyes-alt)
 
 Uli's idea: people jump from word to word, because they already see the next one. It feels like wind.
 
@@ -101,7 +101,7 @@ Literature:
 - **It sends** nothing. Only the first start downloads the word list.
 - **It changes** nothing.
 
-On every change, GitHub runs the tests, looks for passwords and keys in all commits, and checks the code for known kinds of security holes. The badges at the top show the result. That finds many mistakes, but it's no guarantee, so feel free to read the code.
+On every change, GitHub runs the tests, looks for passwords and keys in all commits, and checks the code for known kinds of security holes. The badges at the top show the result. The [OpenSSF Scorecard](https://scorecard.dev) is an outside check: it rates from 0 to 10 how carefully a project is run. None of this is a guarantee, so feel free to read the code. Found a hole? See [SECURITY.md](SECURITY.md).
 
 ## License
 

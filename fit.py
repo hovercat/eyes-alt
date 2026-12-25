@@ -27,7 +27,7 @@ words["prev_length"] = g.length.shift(1).fillna(5)
 words["prev_stop"] = g.stop.shift(1).fillna(1)
 data = raw.drop(columns="Word").merge(words, on=["Text_ID", "Word_Number"]).sort_values(["Participant_ID", "Text_ID", "Word_Number"])
 data["prev_skipped"] = data.groupby(["Participant_ID", "Text_ID"]).IA_SKIP.shift(1).fillna(0)
-# "short" = short and very familiar (is, a, but, and). Uli: "cpr" is short too, but nobody flies over it.
+# "short" = short and very familiar (is, a, but, and). "cpr" is short too, but nobody flies over it.
 for t in (data, words):
     t["short"] = ((t.length <= 3) & (t.zipf >= 6)).astype(int)  # length x familiarity was no better
 data["prev_skipped_length"] = data.prev_skipped * data.prev_length

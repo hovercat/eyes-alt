@@ -3,7 +3,7 @@
 # requires-python = ">=3.12"
 # dependencies = ["pandas", "numpy", "wordfreq>=3.1"]
 # ///
-"""Uli: short words are not all flown over, only the familiar ones. What do 84 people do?"""
+"""Short words are not all flown over, only the familiar ones. What do 84 people do?"""
 import math, pathlib, re, sys
 import pandas as pd
 from wordfreq import zipf_frequency

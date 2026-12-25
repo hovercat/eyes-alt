@@ -33,6 +33,14 @@ def test_heavy_words_stop_the_eyes():
     assert flow(heavy)[0] < 0 and "Multifaceted" in eye_trouble(heavy)[0]
 
 
+def test_german_words_are_known():
+    [easy] = split_bits("Die Katze sitzt auf dem Tisch und schaut aus dem Fenster.")
+    [heavy] = split_bits("Verwaltungsrechtliche Zuständigkeitsregelungen erfordern Harmonisierungsbestrebungen.")
+    assert easy.language == heavy.language == "de"
+    assert flow(easy)[0] > 0 and not eye_trouble(easy)
+    assert flow(heavy)[0] < flow(easy)[0] and eye_trouble(heavy)
+
+
 if __name__ == "__main__":
     for name, test in list(globals().items()):
         if name.startswith("test_"):

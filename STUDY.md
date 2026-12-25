@@ -62,6 +62,7 @@ With eyes-alt, all three heavy versions were rated lower (`full.txt`).
 - The heavy texts were written by Claude, with exactly the kind of words eyes-alt looks for. A test with someone else's texts is missing.
 - The version of eyes-alt that did best on these three texts was kept, so the result may look a little too good.
 - With eyes-alt, reply-alt is worse at noticing READMEs that never say what they are: they lose 1.8 points instead of 6.7. Cause unknown.
+- German texts use a German word list, but the rest was built from people reading English. German words are longer, so German may look a bit too heavy.
 - Long, nested sentences made of short words are not noticed.
 - The 84 people read ordinary texts, not READMEs.
 

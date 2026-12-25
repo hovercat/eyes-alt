@@ -69,7 +69,7 @@ It was compared with the eyes of 84 real people who read English texts. Half of 
 
 What it can't do:
 
-- **It works for English only.**
+- **It knows only English and German.** It was compared with people reading English. For German it uses German words, but nobody has checked it against real eyes.
 - **It doesn't know if your text is true, clear or interesting.** For that, there is [reply-alt](https://github.com/hovercat/reply-alt).
 - **It misses long, nested sentences** made of short words.
 - **It doesn't know your readers.** Programmers know "git" better than it thinks.

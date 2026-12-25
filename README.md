@@ -92,3 +92,9 @@ Literature:
 ## Files
 
 `fit.py` (eyes), `flow_vs_people.py`, `run.sh` and `compare.py` (whole reader), `words.csv` and `sentences.csv` (people against model), `runs-first-flow/` (before names like READMEs were fixed). The raw data (70 MB) is at https://osf.io/sjefs/, file `Provo_Corpus-Eyetracking_Data.csv`.
+
+## License
+
+[CC BY 4.0](LICENSE): use, change and share it, also commercially, as long as you credit hovercat.
+
+Not covered: the texts and reading data from the Provo Corpus in `words.csv` and `sentences.csv`. They belong to their authors.

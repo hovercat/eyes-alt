@@ -4,6 +4,9 @@
 
 Uli's idea: people jump from word to word, because they already see the next one. It feels like wind.
 
+> [!IMPORTANT]
+> **Code and documentation are written by AI.** It was made with lots of care, using Claude Opus 5.6 and [reply-alt](https://github.com/hovercat/reply-alt).
+
 ## Install
 
 Type this into the Claude Code chat:

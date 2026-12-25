@@ -10,4 +10,4 @@ done; done | xargs -P 8 -L 1 sh -c '
   config=$0 reader=$1 text=$2 seed=$3; shift 3
   [ "$config" = before ] && set -- --without look
   out=runs/$(basename "$text" .md)--$config--s$seed
-  [ -s "$out.json" ] || "$reader" "$text" --seed "$seed" --no-voice --readers power-user skimmer non-native "$@" --json "$out.json" > "$out.txt" 2>&1 || echo "FAILED $out"'
+  [ -s "$out.json" ] || "$reader" "$text" --seed "$seed" --no-voice --readers you skimmer non-native "$@" --json "$out.json" > "$out.txt" 2>&1 || echo "FAILED $out"'
